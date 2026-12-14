@@ -1,0 +1,51 @@
+@title Investigate plant growth
+@subject Scientific method
+@strategy hardest-last
+@extra mistake
+@extra order
+@problem
+Design a fair experiment to determine whether light affects plant growth.
+
+@step Ask a testable question
+@difficulty 1
+@why A testable question identifies the variables that will be compared.
+@explain What makes this question testable?
+@hint Include both light and plant growth in the question.
+@check keywords light || plant growth
+@wrong Does light exist?
+@wrong-why This does not describe a comparison or an outcome that can be measured.
+@work
+Does the amount of light affect plant growth?
+
+@step State a hypothesis
+@difficulty 2
+@why A hypothesis predicts a relationship between independent and dependent variables.
+@hint Predict the effect of more light on growth.
+@check keywords light || growth
+@wrong Plants grow because they are plants.
+@wrong-why This is a general statement, not a prediction about the tested variables.
+@work
+Plants receiving more light will grow taller than plants receiving less light.
+
+@step Identify variables
+@difficulty 3
+@hint Name the factor changed, the result measured, and factors kept constant.
+@check keywords light || height || water
+@work
+Independent variable: amount of light.
+Dependent variable: plant height.
+Controlled variables: soil, water, temperature, and pot size.
+
+@step Design the comparison
+@difficulty 4
+@why A fair comparison changes only the independent variable.
+@check keywords same || control
+@work
+Grow identical plants in the same conditions, with one group receiving less light and one receiving more light.
+
+@step Measure and analyze
+@difficulty 5
+@why Repeated measurements reduce the chance that a random difference affects the conclusion.
+@hint Measure the same way for both groups over the same period.
+@work
+Measure plant height at the same time each day for two weeks, repeat the experiment, and compare average growth.

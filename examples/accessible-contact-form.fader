@@ -1,0 +1,42 @@
+@title Build an accessible contact form
+@subject Web design
+@strategy backward
+@extra mistake
+@extra order
+@problem
+Build a small accessible contact form with a clear heading, labelled email input, and a submit button.
+
+@step Add the form heading
+@why A top-level heading introduces the form without skipping heading levels.
+@explain Why start with an h1 instead of jumping straight to an h3?
+@work
+<h1>Contact us</h1>
+
+@step Open the form and label the email field
+@hint Pair a <label for="email"> with an <input id="email">.
+@wrong <form id="contact"><input type="email" name="email" placeholder="Email">
+@wrong-why Placeholder text is not a substitute for an accessible label.
+@check test accessibleForm
+@work
+<form id="contact">
+  <label for="email">Email address</label>
+  <input id="email" name="email" type="email" required>
+
+@step Add a submit button and close the form
+@hint Give the button visible text so screen readers announce its action.
+@check test accessibleForm
+@work
+  <button type="submit">Send message</button>
+</form>
+
+@test accessibleForm
+const unlabelled = t.a11y.unlabelledInputs();
+const emptyBtns = t.a11y.emptyButtons();
+const headingsOk = t.a11y.headingOrderOk();
+const noMissingAlt = t.a11y.imagesWithoutAlt().length === 0;
+if (!headingsOk) return { pass: false, message: 'Keep heading levels in order without skipping levels.' };
+if (unlabelled.length > 0) return { pass: false, message: 'Add a label to every input field.' };
+if (emptyBtns.length > 0) return { pass: false, message: 'Give every button an accessible name.' };
+if (!noMissingAlt) return { pass: false, message: 'Add an alt attribute to every image.' };
+if (!t.$('form') || !t.$('input')) return { pass: false, message: 'Include a form with an email input.' };
+return { pass: true, message: 'Correct. Your form meets the accessibility checks.' };

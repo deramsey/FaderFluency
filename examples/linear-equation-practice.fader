@@ -1,0 +1,41 @@
+@title Solve and verify a linear equation
+@subject Algebra
+@strategy backward
+@extra mistake
+@extra order
+@problem
+Solve 2x + 2 = 8, state the method, and verify the numeric answer.
+
+@step Subtract 2 from both sides
+@why Subtracting the same value from both sides keeps the equation balanced.
+@explain Why subtract 2 before dividing by 2?
+@hint Remove the constant term on the left side first.
+@check math 2x = 6
+@wrong 2x = 10
+@wrong-why You should subtract 2 from 8, not add 2.
+@work
+2x = 6
+
+@step Divide both sides by 2
+@hint Divide 6 by 2 to isolate x.
+@check answer 3
+@tolerance 0.01
+@work
+x = 3
+
+@step Explain the rule used
+@hint Mention both "balance" and "divide".
+@check keywords balance || divide
+@work
+We keep the equation in balance and divide both sides by 2.
+
+@step Write the solution set
+@hint Format as x = 3.
+@check pattern /^x\s*=\s*3$/i
+@work
+x = 3
+
+@step Sanity check in your own words
+@why Plugging x = 3 back in gives 2(3) + 2 = 8, confirming the answer.
+@work
+Check: 2(3) + 2 = 8, which matches the right-hand side.

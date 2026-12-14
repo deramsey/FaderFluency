@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandbox spike</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 46rem; margin: 1rem auto; padding: 0 1rem; }
+  button { font: inherit; padding: .4rem .8rem; margin: .2rem .2rem .2rem 0; }
+  pre { background: #f3f3f3; padding: .75rem; white-space: pre-wrap; }
+  #tick { font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<h1>Student-code sandbox spike</h1>
+<p>Open this file directly in a browser (double-click it). Live counter, ticks every 100 ms: <strong id="tick">0</strong></p>
+<p>If the counter stops while a test runs, that approach freezes the page.</p>
+
+<h2>Test A: infinite loop in a Web Worker</h2>
+<p>Expected: terminated after 1 s, counter keeps moving.</p>
+<button id="a">Run test A</button>
+
+<h2>Test B: infinite loop in a sandboxed iframe</h2>
+<p>Expected (hope): the counter keeps moving and the frame is replaced after 1 s. <strong>This may freeze the tab. If it does, close the tab and report it.</strong></p>
+<button id="b">Run test B</button>
+
+<h2>Test C: iframe cannot touch the page or the network</h2>
+<p>Expected: every line below says BLOCKED.</p>
+<button id="c">Run test C</button>
+
+<h2>Results</h2>
+<pre id="out"></pre>
+
+<script>
+var out = document.getElementById('out');
+function log(m) { out.textContent += m + '\n'; }
+
+var n = 0;
+setInterval(function () { document.getElementById('tick').textContent = ++n; }, 100);
+
+// A: worker
+document.getElementById('a').onclick = function () {
+  var src = 'onmessage=function(){ while(true){} }';
+  var w = new Worker(URL.createObjectURL(new Blob([src], { type: 'text/javascript' })));
+  var t0 = performance.now();
+  w.postMessage('go');
+  setTimeout(function () { w.terminate(); log('A: worker terminated after ' + Math.round(performance.now() - t0) + ' ms'); }, 1000);
+};
+
+// B and C share a helper: run code in a sandboxed frame, get the result by postMessage.
+function runInFrame(code, ms, done) {
+  var f = document.createElement('iframe');
+  f.setAttribute('sandbox', 'allow-scripts'); // no allow-same-origin
+  f.style.display = 'none';
+  var finished = false;
+  function finish(msg) {
+    if (finished) return; finished = true;
+    window.removeEventListener('message', onMsg);
+    f.remove(); done(msg);
+  }
+  function onMsg(e) { if (e.source === f.contentWindow) finish(e.data); }
+  window.addEventListener('message', onMsg);
+  var t0 = performance.now();
+  setTimeout(function () { finish('TIMEOUT after ' + Math.round(performance.now() - t0) + ' ms'); }, ms);
+  f.srcdoc = '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'unsafe-inline\'">' +
+             '<script>' + code + '<\/script>';
+  document.body.appendChild(f);
+}
+
+document.getElementById('b').onclick = function () {
+  log('B: starting infinite loop in iframe...');
+  runInFrame('while(true){}', 1000, function (m) { log('B: ' + m + ' (counter at ' + n + ')'); });
+};
+
+document.getElementById('c').onclick = function () {
+  var code = [
+    'var r = [];',
+    'try { var x = parent.document.title; r.push("parent DOM: READABLE " + x); } catch (e) { r.push("parent DOM: BLOCKED"); }',
+    'try { localStorage.setItem("k","v"); r.push("localStorage: ALLOWED"); } catch (e) { r.push("localStorage: BLOCKED"); }',
+    'try { document.cookie = "a=b"; r.push("cookie: " + (document.cookie ? "ALLOWED" : "BLOCKED")); } catch (e) { r.push("cookie: BLOCKED"); }',
+    'fetch("https://example.com/").then(function(){ r.push("network fetch: ALLOWED"); }, function(){ r.push("network fetch: BLOCKED"); }).then(function(){ parent.postMessage(r.join("\\n    "), "*"); });'
+  ].join('\n');
+  runInFrame(code, 3000, function (m) { log('C:\n    ' + m); });
+};
+</script>
+</body>
+</html>

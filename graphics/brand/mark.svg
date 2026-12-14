@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 85 85" role="img" aria-labelledby="title">
+<title id="title">Fader Fluency</title>
+<rect x="8" y="8" width="19" height="19" rx="3.5" fill="#132F2B"/>
+<rect x="33" y="8" width="19" height="19" rx="3.5" fill="#132F2B"/>
+<rect x="58" y="8" width="19" height="19" rx="3.5" fill="#132F2B"/>
+<rect x="8" y="33" width="19" height="19" rx="3.5" fill="#132F2B"/>
+<rect x="33" y="33" width="19" height="19" rx="3.5" fill="#132F2B"/>
+<rect x="58" y="33" width="19" height="19" rx="3.5" fill="none" stroke="#132F2B" stroke-width="2.5"/>
+<rect x="8" y="58" width="19" height="19" rx="3.5" fill="#132F2B"/>
+<rect x="33" y="58" width="19" height="19" rx="3.5" fill="none" stroke="#132F2B" stroke-width="2.5"/>
+<rect x="58" y="58" width="19" height="19" rx="3.5" fill="none" stroke="#132F2B" stroke-width="2.5"/>
+</svg>

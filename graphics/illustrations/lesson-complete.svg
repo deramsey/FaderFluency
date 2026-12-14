@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" role="img" aria-labelledby="title description">
+<title id="title">Lesson complete</title>
+<desc id="description">Four completed steps ascend toward a highlighted final step.</desc>
+<rect x="0.5" y="0.5" width="439" height="299" rx="23" fill="#F6F6EE" stroke="#D8E2D7"/><defs><pattern id="dot-grid" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#BACABD"/></pattern></defs><rect x="0" y="0" width="440" height="300" rx="23" fill="url(#dot-grid)" opacity=".75"/>
+<path d="M50 210H104V177H161V143H219V109H278V76H337" fill="none" stroke="#ABC0AE" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="94" y="181" width="108" height="53" rx="9" fill="#BECFC0"/>
+<rect x="91" y="176" width="108" height="53" rx="9" fill="#E8F0E2" stroke="#89A898" stroke-width="1.5"/>
+<circle cx="114" cy="202" r="12" fill="#D1E4CD" />
+<path d="m109 202 3 3 6-6" stroke="#132F2B" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M138 199L179 199" fill="none" stroke="#4C6C60" stroke-width="2" stroke-linecap="round" />
+<path d="M138 207L163 207" fill="none" stroke="#719487" stroke-width="2" stroke-linecap="round" />
+<rect x="154" y="150" width="108" height="53" rx="9" fill="#BECFC0"/>
+<rect x="151" y="145" width="108" height="53" rx="9" fill="#E8F0E2" stroke="#89A898" stroke-width="1.5"/>
+<circle cx="174" cy="171" r="12" fill="#D1E4CD" />
+<path d="m169 171 3 3 6-6" stroke="#132F2B" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M198 168L239 168" fill="none" stroke="#4C6C60" stroke-width="2" stroke-linecap="round" />
+<path d="M198 176L223 176" fill="none" stroke="#719487" stroke-width="2" stroke-linecap="round" />
+<rect x="214" y="119" width="108" height="53" rx="9" fill="#BECFC0"/>
+<rect x="211" y="114" width="108" height="53" rx="9" fill="#E8F0E2" stroke="#89A898" stroke-width="1.5"/>
+<circle cx="234" cy="140" r="12" fill="#D1E4CD" />
+<path d="m229 140 3 3 6-6" stroke="#132F2B" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M258 137L299 137" fill="none" stroke="#4C6C60" stroke-width="2" stroke-linecap="round" />
+<path d="M258 145L283 145" fill="none" stroke="#719487" stroke-width="2" stroke-linecap="round" />
+<rect x="274" y="87" width="108" height="53" rx="9" fill="#BECFC0"/>
+<rect x="271" y="82" width="108" height="53" rx="9" fill="#DAF581" stroke="#78946A" stroke-width="1.5"/>
+<circle cx="295" cy="108" r="14" fill="#132F2B" />
+<path d="m287.5 108 5 5 10-10" stroke="#DAF581" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 104L360 104" fill="none" stroke="#132F2B" stroke-width="2" stroke-linecap="round" />
+<path d="M320 113L346 113" fill="none" stroke="#4C6C60" stroke-width="2" stroke-linecap="round" />
+<path d="M354 46v18m-9-9h18M396 60v10m-5-5h10M390 32v10m-5-5h10" fill="none" stroke="#698D6B" stroke-width="2" stroke-linecap="round"/>
+</svg>

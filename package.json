@@ -1,0 +1,36 @@
+{
+  "name": "fader-fluency",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "npm run build:player-assets && vitest run tests",
+    "test:watch": "npm run build:player-assets && vitest tests",
+    "test:e2e": "npm run build:player-assets && playwright test",
+    "typecheck": "tsc --noEmit",
+    "build:player-assets": "node src/build/player-assets.mjs",
+    "dev:editor": "vite --config vite.config.ts",
+    "build:editor": "npm run build:player-assets && vite build --config vite.config.ts",
+    "preview:editor": "vite preview --config vite.config.ts",
+    "player:dev": "node src/build/dev-page.mjs",
+    "spike:scorm": "node spikes/scorm/build.mjs",
+    "spike:h5p-inspect": "node spikes/h5p/inspect.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "jszip": "^3.10.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

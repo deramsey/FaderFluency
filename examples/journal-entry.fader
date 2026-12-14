@@ -1,0 +1,40 @@
+@title Record a journal entry
+@subject Accounting
+@strategy forward
+@extra mistake
+@problem
+Record the purchase of $500 of office supplies for cash.
+
+@step Identify the accounts
+@why The transaction affects Office Supplies and Cash.
+@explain Which account represents the resource received?
+@hint Look for the asset accounts involved.
+@check keywords office supplies || cash
+@wrong Supplies Expense and Cash
+@wrong-why The supplies are an asset until consumed, not an immediate expense.
+@work
+Office Supplies and Cash
+
+@step Decide debit and credit
+@why Assets increase with debits and decrease with credits.
+@hint One asset is increasing and the other is decreasing.
+@check answer debit office supplies and credit cash
+@wrong Debit Cash and credit Office Supplies
+@wrong-why Cash decreases, so it is credited, not debited.
+@work
+Debit Office Supplies; credit Cash
+
+@step Enter the amounts
+@why Debits and credits must have equal dollar amounts.
+@hint Use the $500 transaction amount for both entries.
+@check pattern /^\$?500$/
+@work
+Debit Office Supplies $500
+Credit Cash $500
+
+@step Verify the entry balances
+@hint Confirm total debits equal total credits.
+@check answer balanced
+@work
+Total debits = $500
+Total credits = $500

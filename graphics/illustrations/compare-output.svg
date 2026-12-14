@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" role="img" aria-labelledby="title description">
+<title id="title">Compare preview and target</title>
+<desc id="description">Two sample form previews sit side by side. The target shows a feedback message below the form.</desc>
+<rect x="0.5" y="0.5" width="439" height="299" rx="23" fill="#F6F6EE" stroke="#D8E2D7"/><defs><pattern id="dot-grid" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#BACABD"/></pattern></defs><rect x="0" y="0" width="440" height="300" rx="23" fill="url(#dot-grid)" opacity=".75"/>
+<rect x="38" y="68" width="177" height="177" rx="15" fill="#DBE6DB"/>
+<rect x="35" y="62" width="177" height="177" rx="15" fill="#FFFFFF" stroke="#92ACA0" stroke-width="1.5"/>
+<text x="48" y="86" fill="#132F2B" font-family="system-ui,sans-serif" font-size="10" font-weight="650" letter-spacing="1.2">YOUR PREVIEW</text>
+<path d="M35 99L212 99" fill="none" stroke="#719487" stroke-width="1" stroke-linecap="round" />
+<rect x="48" y="114" width="151" height="111" rx="8" fill="#F6F6EE" stroke="#A8BFB0"/>
+<path d="M62 130L124 130" fill="none" stroke="#132F2B" stroke-width="2.5" stroke-linecap="round" />
+<rect x="62" y="143" width="119" height="18" rx="4" fill="#FFFFFF" stroke="#859E90"/>
+<rect x="62" y="173" width="52" height="16" rx="4" fill="#132F2B"/>
+<rect x="62" y="199" width="118" height="14" rx="3" fill="none" stroke="#859E90" stroke-dasharray="3 3"/>
+<rect x="231" y="68" width="177" height="177" rx="15" fill="#DBE6DB"/>
+<rect x="228" y="62" width="177" height="177" rx="15" fill="#DAF581" stroke="#92ACA0" stroke-width="1.5"/>
+<text x="241" y="86" fill="#132F2B" font-family="system-ui,sans-serif" font-size="10" font-weight="650" letter-spacing="1.2">TARGET</text>
+<path d="M228 99L405 99" fill="none" stroke="#719487" stroke-width="1" stroke-linecap="round" />
+<rect x="241" y="114" width="151" height="111" rx="8" fill="#F6F6EE" stroke="#A8BFB0"/>
+<path d="M255 130L317 130" fill="none" stroke="#132F2B" stroke-width="2.5" stroke-linecap="round" />
+<rect x="255" y="143" width="119" height="18" rx="4" fill="#FFFFFF" stroke="#859E90"/>
+<rect x="255" y="173" width="52" height="16" rx="4" fill="#132F2B"/>
+<rect x="255" y="199" width="118" height="14" rx="3" fill="#F7BD95"/>
+<path d="M262 206L326 206" fill="none" stroke="#132F2B" stroke-width="1.5" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #111; background: #fff; font-family: Arial, sans-serif; line-height: 1.45; }
+.print-toolbar { position: sticky; top: 0; display: flex; gap: 1rem; align-items: center; padding: .75rem 1rem; border-bottom: 1px solid #4C6C60; background: #F6F6EE; color: #132F2B; }
+.print-toolbar-brand { display: inline-flex; align-items: center; gap: .45rem; }
+.print-toolbar button { border: 2px solid #132F2B; background: #132F2B; color: #fff; padding: .5rem .85rem; font-weight: 700; border-radius: 6px; cursor: pointer; }
+.print-rung { max-width: 8.5in; margin: 0 auto; padding: .6in; }
+.print-title-row { display: flex; align-items: flex-start; gap: .6rem; margin-bottom: .4rem; }
+.print-brand-mark { flex-shrink: 0; margin-top: .15rem; color: #132F2B; }
+.print-rung h1 { margin: 0 0 .25rem; }
+.print-meta { display: flex; justify-content: space-between; border-bottom: 1px solid #444; margin-bottom: 1rem; }
+.print-step { margin: 0 0 1rem; break-inside: avoid; page-break-inside: avoid; }
+.print-step h2 { font-size: 1.1rem; }
+.print-work { white-space: pre-wrap; border-left: 3px solid #444; padding-left: .75rem; }
+.response-box { min-height: 1.4rem; margin: .5rem 0; border: 1px solid #111; background: repeating-linear-gradient(to bottom, transparent 0, transparent 1.35rem, #444 1.36rem, #444 1.42rem); }
+.response-box.code { height: 7.5rem; }
+.response-box.compact { height: 2.8rem; }
+.response-box.medium { height: 4.5rem; }
+.mistake-badge { display: inline-block; border: 1px solid #111; padding: .15rem .4rem; font-weight: 700; }
+.flawed-work { border: 1px solid #444; padding: .5rem; white-space: pre-wrap; }
+.order-item { display: grid; grid-template-columns: 3.5rem 1fr; gap: .5rem; align-items: start; border-bottom: 1px solid #444; padding: .5rem 0; break-inside: avoid; }
+.number-box { border: 1px solid #111; min-height: 2rem; }
+@media print {
+  .print-toolbar { display: none !important; }
+  @page { margin: .6in; size: auto; }
+  .print-rung { break-after: page; page-break-after: always; max-width: none; padding: 0; }
+  .print-rung:last-of-type { break-after: auto; page-break-after: auto; }
+}

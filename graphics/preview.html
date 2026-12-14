@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fader Fluency · Graphics and icons</title>
+<link rel="icon" href="brand/app-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="palette.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--ff-paper); color: var(--ff-ink); font: 16px/1.55 system-ui, sans-serif; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-underline-offset: 4px; }
+  a:focus-visible { outline: 3px solid var(--ff-focus-light); outline-offset: 4px; }
+  .wrap { width: min(1320px, calc(100% - 88px)); margin: 0 auto; }
+  .mast { background: var(--ff-ink); color: var(--ff-white); padding: 24px 0 48px; }
+  .mast a:focus-visible { outline-color: var(--ff-focus-dark); }
+  .bar { display: flex; justify-content: space-between; align-items: center; gap: 24px; border-bottom: 1px solid #4d685f; padding-bottom: 22px; }
+  .bar img { width: 198px; }
+  .bar nav { display: flex; gap: clamp(14px, 3vw, 36px); color: var(--ff-sage); font-size: 14px; flex-wrap: wrap; }
+  .bar a { text-decoration: none; }
+  .bar a:hover { color: var(--ff-white); text-decoration: underline; }
+  .mast-content { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: center; padding-top: 46px; }
+  .mast h1 { margin: 0; font-size: clamp(48px, 6.8vw, 100px); font-weight: 720; line-height: .99; letter-spacing: -.075em; }
+  .mast h1 span { display: block; color: var(--ff-lime); }
+  .mast p { max-width: 32ch; color: var(--ff-sage); font-size: 16px; margin: 24px 0 0; }
+  .page-section { padding: 44px 0 48px; border-bottom: 1px solid #c6d4c8; }
+  h2 { margin: 0 0 21px; font-size: clamp(32px, 4.5vw, 52px); font-weight: 680; letter-spacing: -.05em; line-height: 1.03; }
+  h3 { font-size: 18px; margin: 0 0 11px; letter-spacing: -.02em; }
+  .brand-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) .75fr; gap: 14px; }
+  .brand-row figure, .art-row figure { margin: 0; min-width: 0; }
+  .brand-plate { display: grid; place-items: center; min-height: 138px; background: #fff; border: 1px solid #d8e2d7; border-radius: 18px; padding: 20px; }
+  .brand-plate.dark { background: var(--ff-ink); border-color: var(--ff-ink); }
+  .lockup { width: min(100%, 270px); }
+  .icon-sizes { display: flex; justify-content: center; align-items: end; gap: 12px; }
+  figcaption { margin-top: 8px; color: var(--ff-muted); font-size: 13px; }
+  .palette { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+  .palette li { display: flex; align-items: center; gap: 9px; font-size: 12px; min-width: 0; }
+  .palette span { display: block; width: 25px; height: 25px; border: 1px solid #91a69a; border-radius: 7px; flex: 0 0 auto; }
+  .palette code { color: var(--ff-muted); }
+  .art-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .art-row img { width: 100%; }
+  .art-row figcaption { font-weight: 620; color: var(--ff-ink); }
+  .icon-group + .icon-group { margin-top: 24px; }
+  .icon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(114px, 1fr)); gap: 7px; }
+  .icon-card { display: grid; justify-items: center; align-content: start; min-height: 82px; margin: 0; padding: 12px 4px 8px; background: #fff; border: 1px solid #d8e2d7; border-radius: 10px; text-align: center; }
+  .icon-card figcaption { color: var(--ff-ink); font: 11px/1.3 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+  footer { color: var(--ff-muted); font-size: 13px; padding: 22px 0 28px; }
+  .sprites { position: absolute; }
+  @media (max-width: 900px) {
+    .wrap { width: calc(100% - 42px); }
+    .mast-content { gap: 24px; }
+    .palette { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 650px) {
+    .wrap { width: calc(100% - 32px); }
+    .mast { padding: 16px 0 28px; }
+    .bar { align-items: start; flex-direction: column; gap: 12px; padding-bottom: 16px; }
+    .mast-content { grid-template-columns: 1fr; padding-top: 26px; }
+    .mast p { margin-top: 12px; }
+    .page-section { padding: 32px 0; }
+    .brand-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .brand-row figure:last-child { grid-column: 1 / -1; }
+    .brand-plate { min-height: 100px; padding: 10px; }
+    .palette { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .art-row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" class="sprites">
+<symbol id="ff-lesson-new" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10l-7-7zM13 3v7h7M8 15h8m-4-4v8"/></g></symbol>
+<symbol id="ff-lesson-open" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 18V6a2 2 0 0 1 2-2H9l2 3h7a2 2 0 0 1 2 2v1M2.5 18a2 2 0 0 0 2 2H17a2 2 0 0 0 1.8-1.1l3.1-6.4a1 1 0 0 0-.9-1.5H8a2 2 0 0 0-1.8 1.1L2.5 18z"/></g></symbol>
+<symbol id="ff-lesson-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10M11 3l6 6h-6V3zM18 12v9m-4-4 4 4 4-4"/></g></symbol>
+<symbol id="ff-sample-library" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16m5-16v16m5-15 5-1 3 15-5 1-3-15z"/></g></symbol>
+<symbol id="ff-autosaved" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18a4.5 4.5 0 1 1 .7-8.9 6 6 0 0 1 11.5 1.6A3.7 3.7 0 1 1 18 18M9 16l2 2 4.5-4.5"/></g></symbol>
+<symbol id="ff-step-add" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h12M4 11h8M4 17h5M18 11v8m-4-4h8"/></g></symbol>
+<symbol id="ff-step-delete" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 10v7m4-7v7"/></g></symbol>
+<symbol id="ff-step-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l-1 6 3 3v2H7v-2l3-3-1-6zm3 11v7"/></g></symbol>
+<symbol id="ff-step-difficulty" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19v-4h3m3 4v-8h3m3 8V6h4v13M3 19h19"/></g></symbol>
+<symbol id="ff-why" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11h-9l-5 4v-4H4V5zm4 4h8m-8 3h5"/></g></symbol>
+<symbol id="ff-self-explain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16H9l-5 4V5h16v5m-12-1h8m-8 3h4m2.5 6.5-.5 2.5 2.5-.5L22 15l-2-2-5.5 5.5z"/></g></symbol>
+<symbol id="ff-settings" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h4m4 0h8M4 12h9m4 0h3M4 18h3m4 0h9"/><circle cx="10" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="9" cy="18" r="2"/></g></symbol>
+<symbol id="ff-live-preview" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3V5zm0 4h18m-14-2h.01m5 5 3 2-3 2v-4z"/></g></symbol>
+<symbol id="ff-validation" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 22 20H2L12 4zm0 6v4m0 3h.01"/></g></symbol>
+<symbol id="ff-fade-backward" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18m0 7H11m3-3-3 3 3 3M3 19h10m4 0h1m2 0h1"/></g></symbol>
+<symbol id="ff-fade-forward" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h10m-3-3 3 3-3 3m1 4h10M3 19h1m2 0h1"/></g></symbol>
+<symbol id="ff-fade-random" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h3l12 12h3m-3-3 3 3-3 3M3 18h3l3-3m6-6 3-3h3m-3-3 3 3-3 3"/></g></symbol>
+<symbol id="ff-fade-chunked" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h8v5H3V6zm0 7h8v5H3v-5zm12-7h6v12h-6V6z"/></g></symbol>
+<symbol id="ff-fade-hardest-last" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19v-3m5 3v-7m5 7V8m5 11V4m-2.5 2.5L19 4l2.5 2.5"/></g></symbol>
+<symbol id="ff-rung-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16m-4 4v12M8 8v12m0-10h8m-8 5h8m-8 5h8"/></g></symbol>
+<symbol id="ff-rung-mistake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 15H4V4h13v6M7 8h6m-6 3h3m9 7 3 3"/><circle cx="16" cy="15" r="4"/><path d="M16 13v2m0 2h.01"/></g></symbol>
+<symbol id="ff-rung-order" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h8m-8 6h8m-8 6h8m6-14v16m-3-13 3-3 3 3m-6 10 3 3 3-3"/></g></symbol>
+<symbol id="ff-step-shown" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3V5zm4 5h10m-10 4h7"/></g></symbol>
+<symbol id="ff-step-your-turn" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5H3v14h9m2-2-.5 3 3-.5L22 14l-2.5-2.5L14 17zm4-4 2.5 2.5M7 10h5"/></g></symbol>
+<symbol id="ff-support-level" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h10m4 0h4M3 17h4m4 0h10"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></g></symbol>
+<symbol id="ff-support-more" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 12h10m-10 4h7m7-5v8m-4-4h8"/></g></symbol>
+<symbol id="ff-support-less" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 12h10m-10 4h7m3-1h8"/></g></symbol>
+<symbol id="ff-back" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6-6-6 6 6 6"/></g></symbol>
+<symbol id="ff-next" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></g></symbol>
+<symbol id="ff-move-up" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></g></symbol>
+<symbol id="ff-move-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></g></symbol>
+<symbol id="ff-drag-handle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="5" r="1"/><circle cx="15" cy="5" r="1"/><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="9" cy="19" r="1"/><circle cx="15" cy="19" r="1"/></g></symbol>
+<symbol id="ff-progress" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h3m4 0h2m4 0h3"/><circle cx="3" cy="12" r="1"/><circle cx="9" cy="12" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="21" cy="12" r="1"/></g></symbol>
+<symbol id="ff-hint" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 15c0-2-2-2.5-2-6a6 6 0 1 1 12 0c0 3.5-2 4-2 6v2H8v-2zm1 5h6m-4 2h2"/></g></symbol>
+<symbol id="ff-check-answer" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5H5v15h14v-7M8 11l3 3 9-9"/></g></symbol>
+<symbol id="ff-correct" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 12l3 3 6-6"/><circle cx="12" cy="12" r="9"/></g></symbol>
+<symbol id="ff-try-again" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5h4V1m0 4-4 4m4-4a9 9 0 1 0 1 11M12 8v5m0 3h.01"/></g></symbol>
+<symbol id="ff-reveal-answer" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.5"/></g></symbol>
+<symbol id="ff-start-over" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V5m0 6h6m-6 0a9 9 0 1 1 2 7"/></g></symbol>
+<symbol id="ff-resume" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18l-7-4-7 4V3zm5 4 5 3-5 3V7z"/></g></symbol>
+<symbol id="ff-dismiss" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></g></symbol>
+<symbol id="ff-lesson-complete" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v6a6 6 0 0 1-12 0V3zm0 2H3v3a4 4 0 0 0 3 4m12-7h3v3a4 4 0 0 1-3 4m-6 3v5m-5 1h10m-8-13 2 2 4-4"/></g></symbol>
+<symbol id="ff-answer-text" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3V6zm5 4v4m0-2h5m0-2v4m4 0h1"/></g></symbol>
+<symbol id="ff-answer-math" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 18h11M3 6l3 3m0-3-3 3m6 3h6m-3-3v6"/></g></symbol>
+<symbol id="ff-answer-keywords" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h8l3 4-3 4H3V8zm14 0h1l3 4-3 4h-1m-10-4h.01"/></g></symbol>
+<symbol id="ff-answer-pattern" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5H5v14h3m8-14h3v14h-3m-4-10v6m-2.6-4.5 5.2 3m0-3-5.2 3"/></g></symbol>
+<symbol id="ff-answer-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6m8-12 6 6-6 6m-2-14-4 16"/></g></symbol>
+<symbol id="ff-answer-self-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h10v14H4V5zm3 4h4m-4 4h4m5 2 2 2 4-4"/></g></symbol>
+<symbol id="ff-run-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4V5zm6 3 5 4-5 4V8z"/></g></symbol>
+<symbol id="ff-compare-preview" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h20v14H2V5zm10 0v14M5 9h4m-4 4h4m6-4h4v5h-4V9z"/></g></symbol>
+<symbol id="ff-target-result" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/></g></symbol>
+<symbol id="ff-export-html" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3V4zm0 5h18m-14-2h.01m3 5-2 2 2 2m4-4 2 2-2 2"/></g></symbol>
+<symbol id="ff-export-scorm" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v12H3V8zm2-4h14l2 4H3l2-4zm7 4v5m0 2v2m-2 0h4"/></g></symbol>
+<symbol id="ff-export-h5p" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v4a2 2 0 1 0 4 0V4h6v6h-2a2 2 0 1 0 0 4h2v6h-6v-2a2 2 0 1 0-4 0v2H4v-6h2a2 2 0 1 0 0-4H4V4z"/></g></symbol>
+<symbol id="ff-export-print" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8V3h10v5M7 17H3V9h18v8h-4M7 14h10v7H7v-7zm10-2h1"/></g></symbol>
+<symbol id="ff-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11m-4-4 4 4 4-4M4 16v4h16v-4"/></g></symbol>
+<symbol id="ff-sample-accounting" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18H5V3zm3 0v18m3-13h5m-5 4h5m-5 4h3"/></g></symbol>
+<symbol id="ff-sample-statistics" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16m-13-3v-3h2v3m3 0V9h2v8m3 0V5h2v12"/></g></symbol>
+<symbol id="ff-sample-equations" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h7m-7 8h7m4-8 4 8m0-8-4 8"/></g></symbol>
+<symbol id="ff-sample-scientific-method" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3m-6 12h8m-5 3h.01m2-5h.01"/></g></symbol>
+<symbol id="ff-sample-web-design" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3V4zm0 5h18m-14-2h.01m3 0h.01M6 12h6v5H6v-5zm9 0h3m-3 3h3"/></g></symbol>
+</svg>
+<header class="mast">
+  <div class="wrap">
+    <div class="bar">
+      <img src="brand/lockup-reversed.svg" width="364" height="68" alt="Fader Fluency">
+      <nav aria-label="Package contents">
+        <a href="#identity">Identity</a><a href="#illustrations">Illustrations</a><a href="#icons">Icons</a>
+      </nav>
+    </div>
+    <div class="mast-content">
+      <div>
+        <h1>Graphics <span>&amp; icons</span></h1>
+        <p>Brand artwork and 61 interface icons for the lesson editor, learner player, and exports.</p>
+      </div>
+      <img src="illustrations/fading-ladder.svg" width="800" height="420" alt="A five-rung ladder turns one more shown step into a student step at each rung.">
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="page-section" id="identity">
+    <h2>Identity</h2>
+    <div class="brand-row">
+      <figure><div class="brand-plate"><img class="lockup" src="brand/lockup.svg" alt="Fader Fluency logo on light"></div><figcaption>Primary lockup</figcaption></figure>
+      <figure><div class="brand-plate dark"><img class="lockup" src="brand/lockup-reversed.svg" alt="Fader Fluency logo on dark"></div><figcaption>Reversed lockup</figcaption></figure>
+      <figure><div class="brand-plate"><div class="icon-sizes"><img src="brand/app-icon-192.png" width="72" height="72" alt="Fader Fluency app icon"><img src="brand/app-icon-32.png" width="32" height="32" alt=""><img src="brand/app-icon-16.png" width="16" height="16" alt=""></div></div><figcaption>App icon and favicon</figcaption></figure>
+    </div>
+    <ul class="palette" aria-label="Core colors">
+      <li><span style="background:var(--ff-ink)"></span><div>Spruce<br><code>#132F2B</code></div></li>
+      <li><span style="background:var(--ff-lime)"></span><div>Lime<br><code>#DAF581</code></div></li>
+      <li><span style="background:var(--ff-paper)"></span><div>Paper<br><code>#F6F6EE</code></div></li>
+      <li><span style="background:var(--ff-sage)"></span><div>Sage<br><code>#BFD1C3</code></div></li>
+      <li><span style="background:var(--ff-peach)"></span><div>Apricot<br><code>#F7BD95</code></div></li>
+    </ul>
+  </section>
+  <section class="page-section" id="illustrations">
+    <h2>Illustrations</h2>
+    <div class="art-row">
+      <figure><a href="illustrations/new-lesson.svg"><img src="illustrations/new-lesson.svg" width="440" height="300" alt="A stack of lesson pages with an add symbol"></a><figcaption>New lesson</figcaption></figure>
+      <figure><a href="illustrations/compare-output.svg"><img src="illustrations/compare-output.svg" width="440" height="300" alt="The learner preview and the target result side by side"></a><figcaption>Compare preview and target</figcaption></figure>
+      <figure><a href="illustrations/lesson-complete.svg"><img src="illustrations/lesson-complete.svg" width="440" height="300" alt="Four completed steps with the final step highlighted"></a><figcaption>Lesson complete</figcaption></figure>
+    </div>
+  </section>
+  <section class="page-section" id="icons">
+    <h2>Interface icons</h2>
+    <section class="icon-group"><h3>Lesson editor</h3><div class="icon-grid"><figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-lesson-new"></use></svg><figcaption>lesson-new</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-lesson-open"></use></svg><figcaption>lesson-open</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-lesson-download"></use></svg><figcaption>lesson-download</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-sample-library"></use></svg><figcaption>sample-library</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-autosaved"></use></svg><figcaption>autosaved</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-step-add"></use></svg><figcaption>step-add</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-step-delete"></use></svg><figcaption>step-delete</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-step-pin"></use></svg><figcaption>step-pin</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-step-difficulty"></use></svg><figcaption>step-difficulty</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-why"></use></svg><figcaption>why</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-self-explain"></use></svg><figcaption>self-explain</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-settings"></use></svg><figcaption>settings</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-live-preview"></use></svg><figcaption>live-preview</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-validation"></use></svg><figcaption>validation</figcaption></figure></div></section>
+<section class="icon-group"><h3>Fading and rungs</h3><div class="icon-grid"><figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-fade-backward"></use></svg><figcaption>fade-backward</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-fade-forward"></use></svg><figcaption>fade-forward</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-fade-random"></use></svg><figcaption>fade-random</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-fade-chunked"></use></svg><figcaption>fade-chunked</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-fade-hardest-last"></use></svg><figcaption>fade-hardest-last</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-rung-cap"></use></svg><figcaption>rung-cap</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-rung-mistake"></use></svg><figcaption>rung-mistake</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-rung-order"></use></svg><figcaption>rung-order</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-step-shown"></use></svg><figcaption>step-shown</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-step-your-turn"></use></svg><figcaption>step-your-turn</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-support-level"></use></svg><figcaption>support-level</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-support-more"></use></svg><figcaption>support-more</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-support-less"></use></svg><figcaption>support-less</figcaption></figure></div></section>
+<section class="icon-group"><h3>Player and feedback</h3><div class="icon-grid"><figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-back"></use></svg><figcaption>back</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-next"></use></svg><figcaption>next</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-move-up"></use></svg><figcaption>move-up</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-move-down"></use></svg><figcaption>move-down</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-drag-handle"></use></svg><figcaption>drag-handle</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-progress"></use></svg><figcaption>progress</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-hint"></use></svg><figcaption>hint</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-check-answer"></use></svg><figcaption>check-answer</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-correct"></use></svg><figcaption>correct</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-try-again"></use></svg><figcaption>try-again</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-reveal-answer"></use></svg><figcaption>reveal-answer</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-start-over"></use></svg><figcaption>start-over</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-resume"></use></svg><figcaption>resume</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-dismiss"></use></svg><figcaption>dismiss</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-lesson-complete"></use></svg><figcaption>lesson-complete</figcaption></figure></div></section>
+<section class="icon-group"><h3>Answer checks</h3><div class="icon-grid"><figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-answer-text"></use></svg><figcaption>answer-text</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-answer-math"></use></svg><figcaption>answer-math</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-answer-keywords"></use></svg><figcaption>answer-keywords</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-answer-pattern"></use></svg><figcaption>answer-pattern</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-answer-code"></use></svg><figcaption>answer-code</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-answer-self-check"></use></svg><figcaption>answer-self-check</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-run-code"></use></svg><figcaption>run-code</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-compare-preview"></use></svg><figcaption>compare-preview</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-target-result"></use></svg><figcaption>target-result</figcaption></figure></div></section>
+<section class="icon-group"><h3>Delivery formats</h3><div class="icon-grid"><figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-export-html"></use></svg><figcaption>export-html</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-export-scorm"></use></svg><figcaption>export-scorm</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-export-h5p"></use></svg><figcaption>export-h5p</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-export-print"></use></svg><figcaption>export-print</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-download"></use></svg><figcaption>download</figcaption></figure></div></section>
+<section class="icon-group"><h3>Sample subjects</h3><div class="icon-grid"><figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-sample-accounting"></use></svg><figcaption>sample-accounting</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-sample-statistics"></use></svg><figcaption>sample-statistics</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-sample-equations"></use></svg><figcaption>sample-equations</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-sample-scientific-method"></use></svg><figcaption>sample-scientific-method</figcaption></figure>
+<figure class="icon-card"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#ff-sample-web-design"></use></svg><figcaption>sample-web-design</figcaption></figure></div></section>
+  </section>
+</main>
+<footer class="wrap">Fader Fluency graphics package</footer>
+</body>
+</html>
+

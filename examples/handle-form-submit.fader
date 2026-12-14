@@ -1,0 +1,38 @@
+@title Handle a form submit
+@subject JavaScript
+@strategy backward
+@problem
+Show an error message when the email field is empty.
+
+@step Select the form
+@why The code needs a reference to the element before it can listen to it.
+@explain Why select the form and not the submit button?
+@work
+const form = document.querySelector('#signup');
+
+@step Listen for submit
+@difficulty 2
+@work
+form.addEventListener('submit', (e) => {
+
+@step Stop the default action
+@hint What does the browser do with a form by default?
+@check answer e.preventDefault()
+@wrong e.stopPropagation();
+@wrong-why stopPropagation does not stop the form from submitting.
+@work
+  e.preventDefault();
+
+@step Check the field
+@difficulty 3
+@check test emailEmptyShowsError
+@work
+  if (form.email.value === '') { showError(); }
+});
+
+@test emailEmptyShowsError
+// @fixture <form id="signup"><label for="email">Email</label><input id="email" name="email"><button type="submit">Sign up</button></form><script>function showError() { var p = document.createElement('p'); p.className = 'error'; p.textContent = 'Please enter an email address.'; document.body.appendChild(p); }</script>
+t.$('#signup input[name=email]').value = '';
+t.fire('#signup', 'submit');
+const ok = t.$('.error') !== null;
+return { pass: ok, message: ok ? 'Correct.' : 'Show an error message when the email is empty.' };

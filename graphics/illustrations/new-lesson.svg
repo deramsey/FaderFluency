@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" role="img" aria-labelledby="title description">
+<title id="title">Start a lesson</title>
+<desc id="description">A new lesson page has room for another step.</desc>
+<rect x="0.5" y="0.5" width="439" height="299" rx="23" fill="#F6F6EE" stroke="#D8E2D7"/><defs><pattern id="dot-grid" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#BACABD"/></pattern></defs><rect x="0" y="0" width="440" height="300" rx="23" fill="url(#dot-grid)" opacity=".75"/>
+<g transform="rotate(-11 220 149)"><rect x="138" y="60" width="146" height="184" rx="14" fill="#E1E9D9" stroke="#A9BFAF" stroke-width="1.5"/></g>
+<g transform="rotate(10 220 149)"><rect x="158" y="55" width="146" height="184" rx="14" fill="#E1E9D9" stroke="#A9BFAF" stroke-width="1.5"/></g>
+<rect x="151" y="63" width="146" height="184" rx="14" fill="#DEE7DC"/>
+<rect x="145" y="56" width="146" height="184" rx="14" fill="#FFFFFF" stroke="#8AA698" stroke-width="1.5"/>
+<rect x="159" y="75" width="37" height="13" rx="4" fill="#DAF581"/>
+<path d="M205 81L260 81" fill="none" stroke="#132F2B" stroke-width="3.5" stroke-linecap="round" />
+<path d="M159 100L270 100" fill="none" stroke="#CBD8CC" stroke-width="1.5" stroke-linecap="round" />
+<rect x="159" y="115" width="118" height="28" rx="6" fill="#EAF1E5"/>
+<circle cx="173" cy="129" r="4" fill="#4C6C60" />
+<path d="M187 129L250 129" fill="none" stroke="#132F2B" stroke-width="2" stroke-linecap="round" />
+<rect x="159" y="153" width="118" height="28" rx="6" fill="#EAF1E5"/>
+<circle cx="173" cy="167" r="4" fill="#4C6C60" />
+<path d="M187 167L231 167" fill="none" stroke="#132F2B" stroke-width="2" stroke-linecap="round" />
+<rect x="159" y="191" width="118" height="28" rx="6" fill="#F6F6EE" stroke="#87A194" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M187 205L234 205" fill="none" stroke="#719487" stroke-width="2" stroke-linecap="round" />
+<circle cx="300" cy="204" r="34" fill="#132F2B" stroke="#F6F6EE" stroke-width="5"/>
+<path d="M287 204L313 204" fill="none" stroke="#DAF581" stroke-width="3" stroke-linecap="round" />
+<path d="M300 191L300 217" fill="none" stroke="#DAF581" stroke-width="3" stroke-linecap="round" />
+</svg>

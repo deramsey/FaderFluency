@@ -1,0 +1,368 @@
+[
+  {
+    "name": "lesson-new",
+    "group": "Lesson editor",
+    "symbol": "ff-lesson-new",
+    "file": "icons/lesson-new.svg"
+  },
+  {
+    "name": "lesson-open",
+    "group": "Lesson editor",
+    "symbol": "ff-lesson-open",
+    "file": "icons/lesson-open.svg"
+  },
+  {
+    "name": "lesson-download",
+    "group": "Lesson editor",
+    "symbol": "ff-lesson-download",
+    "file": "icons/lesson-download.svg"
+  },
+  {
+    "name": "sample-library",
+    "group": "Lesson editor",
+    "symbol": "ff-sample-library",
+    "file": "icons/sample-library.svg"
+  },
+  {
+    "name": "autosaved",
+    "group": "Lesson editor",
+    "symbol": "ff-autosaved",
+    "file": "icons/autosaved.svg"
+  },
+  {
+    "name": "step-add",
+    "group": "Lesson editor",
+    "symbol": "ff-step-add",
+    "file": "icons/step-add.svg"
+  },
+  {
+    "name": "step-delete",
+    "group": "Lesson editor",
+    "symbol": "ff-step-delete",
+    "file": "icons/step-delete.svg"
+  },
+  {
+    "name": "step-pin",
+    "group": "Lesson editor",
+    "symbol": "ff-step-pin",
+    "file": "icons/step-pin.svg"
+  },
+  {
+    "name": "step-difficulty",
+    "group": "Lesson editor",
+    "symbol": "ff-step-difficulty",
+    "file": "icons/step-difficulty.svg"
+  },
+  {
+    "name": "why",
+    "group": "Lesson editor",
+    "symbol": "ff-why",
+    "file": "icons/why.svg"
+  },
+  {
+    "name": "self-explain",
+    "group": "Lesson editor",
+    "symbol": "ff-self-explain",
+    "file": "icons/self-explain.svg"
+  },
+  {
+    "name": "settings",
+    "group": "Lesson editor",
+    "symbol": "ff-settings",
+    "file": "icons/settings.svg"
+  },
+  {
+    "name": "live-preview",
+    "group": "Lesson editor",
+    "symbol": "ff-live-preview",
+    "file": "icons/live-preview.svg"
+  },
+  {
+    "name": "validation",
+    "group": "Lesson editor",
+    "symbol": "ff-validation",
+    "file": "icons/validation.svg"
+  },
+  {
+    "name": "fade-backward",
+    "group": "Fading and rungs",
+    "symbol": "ff-fade-backward",
+    "file": "icons/fade-backward.svg"
+  },
+  {
+    "name": "fade-forward",
+    "group": "Fading and rungs",
+    "symbol": "ff-fade-forward",
+    "file": "icons/fade-forward.svg"
+  },
+  {
+    "name": "fade-random",
+    "group": "Fading and rungs",
+    "symbol": "ff-fade-random",
+    "file": "icons/fade-random.svg"
+  },
+  {
+    "name": "fade-chunked",
+    "group": "Fading and rungs",
+    "symbol": "ff-fade-chunked",
+    "file": "icons/fade-chunked.svg"
+  },
+  {
+    "name": "fade-hardest-last",
+    "group": "Fading and rungs",
+    "symbol": "ff-fade-hardest-last",
+    "file": "icons/fade-hardest-last.svg"
+  },
+  {
+    "name": "rung-cap",
+    "group": "Fading and rungs",
+    "symbol": "ff-rung-cap",
+    "file": "icons/rung-cap.svg"
+  },
+  {
+    "name": "rung-mistake",
+    "group": "Fading and rungs",
+    "symbol": "ff-rung-mistake",
+    "file": "icons/rung-mistake.svg"
+  },
+  {
+    "name": "rung-order",
+    "group": "Fading and rungs",
+    "symbol": "ff-rung-order",
+    "file": "icons/rung-order.svg"
+  },
+  {
+    "name": "step-shown",
+    "group": "Fading and rungs",
+    "symbol": "ff-step-shown",
+    "file": "icons/step-shown.svg"
+  },
+  {
+    "name": "step-your-turn",
+    "group": "Fading and rungs",
+    "symbol": "ff-step-your-turn",
+    "file": "icons/step-your-turn.svg"
+  },
+  {
+    "name": "support-level",
+    "group": "Fading and rungs",
+    "symbol": "ff-support-level",
+    "file": "icons/support-level.svg"
+  },
+  {
+    "name": "support-more",
+    "group": "Fading and rungs",
+    "symbol": "ff-support-more",
+    "file": "icons/support-more.svg"
+  },
+  {
+    "name": "support-less",
+    "group": "Fading and rungs",
+    "symbol": "ff-support-less",
+    "file": "icons/support-less.svg"
+  },
+  {
+    "name": "back",
+    "group": "Player and feedback",
+    "symbol": "ff-back",
+    "file": "icons/back.svg"
+  },
+  {
+    "name": "next",
+    "group": "Player and feedback",
+    "symbol": "ff-next",
+    "file": "icons/next.svg"
+  },
+  {
+    "name": "move-up",
+    "group": "Player and feedback",
+    "symbol": "ff-move-up",
+    "file": "icons/move-up.svg"
+  },
+  {
+    "name": "move-down",
+    "group": "Player and feedback",
+    "symbol": "ff-move-down",
+    "file": "icons/move-down.svg"
+  },
+  {
+    "name": "drag-handle",
+    "group": "Player and feedback",
+    "symbol": "ff-drag-handle",
+    "file": "icons/drag-handle.svg"
+  },
+  {
+    "name": "progress",
+    "group": "Player and feedback",
+    "symbol": "ff-progress",
+    "file": "icons/progress.svg"
+  },
+  {
+    "name": "hint",
+    "group": "Player and feedback",
+    "symbol": "ff-hint",
+    "file": "icons/hint.svg"
+  },
+  {
+    "name": "check-answer",
+    "group": "Player and feedback",
+    "symbol": "ff-check-answer",
+    "file": "icons/check-answer.svg"
+  },
+  {
+    "name": "correct",
+    "group": "Player and feedback",
+    "symbol": "ff-correct",
+    "file": "icons/correct.svg"
+  },
+  {
+    "name": "try-again",
+    "group": "Player and feedback",
+    "symbol": "ff-try-again",
+    "file": "icons/try-again.svg"
+  },
+  {
+    "name": "reveal-answer",
+    "group": "Player and feedback",
+    "symbol": "ff-reveal-answer",
+    "file": "icons/reveal-answer.svg"
+  },
+  {
+    "name": "start-over",
+    "group": "Player and feedback",
+    "symbol": "ff-start-over",
+    "file": "icons/start-over.svg"
+  },
+  {
+    "name": "resume",
+    "group": "Player and feedback",
+    "symbol": "ff-resume",
+    "file": "icons/resume.svg"
+  },
+  {
+    "name": "dismiss",
+    "group": "Player and feedback",
+    "symbol": "ff-dismiss",
+    "file": "icons/dismiss.svg"
+  },
+  {
+    "name": "lesson-complete",
+    "group": "Player and feedback",
+    "symbol": "ff-lesson-complete",
+    "file": "icons/lesson-complete.svg"
+  },
+  {
+    "name": "answer-text",
+    "group": "Answer checks",
+    "symbol": "ff-answer-text",
+    "file": "icons/answer-text.svg"
+  },
+  {
+    "name": "answer-math",
+    "group": "Answer checks",
+    "symbol": "ff-answer-math",
+    "file": "icons/answer-math.svg"
+  },
+  {
+    "name": "answer-keywords",
+    "group": "Answer checks",
+    "symbol": "ff-answer-keywords",
+    "file": "icons/answer-keywords.svg"
+  },
+  {
+    "name": "answer-pattern",
+    "group": "Answer checks",
+    "symbol": "ff-answer-pattern",
+    "file": "icons/answer-pattern.svg"
+  },
+  {
+    "name": "answer-code",
+    "group": "Answer checks",
+    "symbol": "ff-answer-code",
+    "file": "icons/answer-code.svg"
+  },
+  {
+    "name": "answer-self-check",
+    "group": "Answer checks",
+    "symbol": "ff-answer-self-check",
+    "file": "icons/answer-self-check.svg"
+  },
+  {
+    "name": "run-code",
+    "group": "Answer checks",
+    "symbol": "ff-run-code",
+    "file": "icons/run-code.svg"
+  },
+  {
+    "name": "compare-preview",
+    "group": "Answer checks",
+    "symbol": "ff-compare-preview",
+    "file": "icons/compare-preview.svg"
+  },
+  {
+    "name": "target-result",
+    "group": "Answer checks",
+    "symbol": "ff-target-result",
+    "file": "icons/target-result.svg"
+  },
+  {
+    "name": "export-html",
+    "group": "Delivery formats",
+    "symbol": "ff-export-html",
+    "file": "icons/export-html.svg"
+  },
+  {
+    "name": "export-scorm",
+    "group": "Delivery formats",
+    "symbol": "ff-export-scorm",
+    "file": "icons/export-scorm.svg"
+  },
+  {
+    "name": "export-h5p",
+    "group": "Delivery formats",
+    "symbol": "ff-export-h5p",
+    "file": "icons/export-h5p.svg"
+  },
+  {
+    "name": "export-print",
+    "group": "Delivery formats",
+    "symbol": "ff-export-print",
+    "file": "icons/export-print.svg"
+  },
+  {
+    "name": "download",
+    "group": "Delivery formats",
+    "symbol": "ff-download",
+    "file": "icons/download.svg"
+  },
+  {
+    "name": "sample-accounting",
+    "group": "Sample subjects",
+    "symbol": "ff-sample-accounting",
+    "file": "icons/sample-accounting.svg"
+  },
+  {
+    "name": "sample-statistics",
+    "group": "Sample subjects",
+    "symbol": "ff-sample-statistics",
+    "file": "icons/sample-statistics.svg"
+  },
+  {
+    "name": "sample-equations",
+    "group": "Sample subjects",
+    "symbol": "ff-sample-equations",
+    "file": "icons/sample-equations.svg"
+  },
+  {
+    "name": "sample-scientific-method",
+    "group": "Sample subjects",
+    "symbol": "ff-sample-scientific-method",
+    "file": "icons/sample-scientific-method.svg"
+  },
+  {
+    "name": "sample-web-design",
+    "group": "Sample subjects",
+    "symbol": "ff-sample-web-design",
+    "file": "icons/sample-web-design.svg"
+  }
+]
