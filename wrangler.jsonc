@@ -1,0 +1,9 @@
+{
+  // Fader Fluency is a static site: the editor is built by Vite into dist/editor and served as-is.
+  // There is no Worker script and no server code.
+  "name": "fader-fluency",
+  "compatibility_date": "2026-12-14",
+  "assets": {
+    "directory": "./dist/editor"
+  }
+}

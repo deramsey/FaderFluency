@@ -7,6 +7,7 @@
     "test": "npm run build:player-assets && vitest run tests",
     "test:watch": "npm run build:player-assets && vitest tests",
     "test:e2e": "npm run build:player-assets && playwright test",
+    "build": "npm run build:editor",
     "typecheck": "tsc --noEmit",
     "build:player-assets": "node src/build/player-assets.mjs",
     "dev:editor": "vite --config vite.config.ts",
