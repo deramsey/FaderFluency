@@ -3,6 +3,10 @@
   // There is no Worker script and no server code.
   "name": "fader-fluency",
   "compatibility_date": "2026-12-14",
+  // Runs before every deploy, so a plain `npx wrangler deploy` builds the site first.
+  "build": {
+    "command": "npm run build"
+  },
   "assets": {
     "directory": "./dist/editor"
   }
