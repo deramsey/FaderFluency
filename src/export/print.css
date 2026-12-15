@@ -10,7 +10,7 @@ body { margin: 0; color: #111; background: #fff; font-family: Arial, sans-serif;
 .print-meta { display: flex; justify-content: space-between; border-bottom: 1px solid #444; margin-bottom: 1rem; }
 .print-step { margin: 0 0 1rem; break-inside: avoid; page-break-inside: avoid; }
 .print-step h2 { font-size: 1.1rem; }
-.print-work { white-space: pre-wrap; border-left: 3px solid #444; padding-left: .75rem; }
+.print-work { white-space: pre-wrap; border: 1px solid #999; padding: .5rem .75rem; }
 .response-box { min-height: 1.4rem; margin: .5rem 0; border: 1px solid #111; background: repeating-linear-gradient(to bottom, transparent 0, transparent 1.35rem, #444 1.36rem, #444 1.42rem); }
 .response-box.code { height: 7.5rem; }
 .response-box.compact { height: 2.8rem; }

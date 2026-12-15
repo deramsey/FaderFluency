@@ -142,7 +142,6 @@ body {
 .fader-problem {
   background: var(--ff-surface);
   border: 1px solid var(--ff-border-soft);
-  border-left: 4px solid var(--ff-primary);
   border-radius: 8px;
   padding: 0.9rem 1.05rem;
   margin-bottom: 1rem;

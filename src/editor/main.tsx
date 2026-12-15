@@ -69,6 +69,9 @@ function App() {
   const [openFileError, setOpenFileError] = useState('');
   const fileRef = useRef<HTMLInputElement>(null);
   const validation = mapValidation(state.lesson);
+  // A brand-new lesson is empty by definition; hold the error banners back until there is something to check.
+  const pristine = !state.lesson.title.trim() && !state.lesson.problem.trim() &&
+    state.lesson.steps.every((s) => !s.title.trim() && !s.work.trim());
   const selected = state.lesson.steps[state.selectedStepIndex] ?? (state.lesson.steps[0] as Step);
 
   useEffect(() => {
@@ -142,6 +145,7 @@ function App() {
           )}
         </div>
         <div className="top-actions">
+          <div className="action-group">
           <button type="button" onClick={() => setModal('templates')}>
             <Icon name="ff-sample-library" size={17} />
             Templates
@@ -161,18 +165,21 @@ function App() {
             <Icon name="ff-lesson-download" size={17} />
             Save .fader
           </button>
-          <button type="button" onClick={() => dispatch({ type: 'undo' })} disabled={!state.undoStack.length}>
+          </div>
+          <div className="action-group">
+          <button type="button" className="quiet" onClick={() => dispatch({ type: 'undo' })} disabled={!state.undoStack.length}>
             <Icon name="ff-back" size={17} />
             Undo
           </button>
-          <button type="button" onClick={() => dispatch({ type: 'redo' })} disabled={!state.redoStack.length}>
+          <button type="button" className="quiet" onClick={() => dispatch({ type: 'redo' })} disabled={!state.redoStack.length}>
             <Icon name="ff-next" size={17} />
             Redo
           </button>
-          <button type="button" onClick={() => setModal('help')}>
+          <button type="button" className="quiet" onClick={() => setModal('help')}>
             <Icon name="ff-why" size={17} />
             Help
           </button>
+          </div>
           <button type="button" className="primary" onClick={() => setModal('export')}>
             <Icon name="ff-download" size={17} />
             Export
@@ -219,7 +226,7 @@ function App() {
           Preview
         </button>
       </nav>
-      {validation.issues.length > 0 && (
+      {!pristine && validation.issues.length > 0 && (
         <aside className="validation-summary" aria-label="Validation summary">
           <strong className="inline-heading">
             <Icon name="ff-validation" size={18} />
@@ -236,7 +243,7 @@ function App() {
           </ul>
         </aside>
       )}
-      {!validation.canExport && (
+      {!pristine && !validation.canExport && (
         <div className="preview-warning">
           <Icon name="ff-validation" size={17} />
           <span>Fix validation errors to refresh the preview. The last valid preview remains visible.</span>
@@ -472,7 +479,7 @@ function StepList({ state, dispatch, validation }: any) {
           <li key={state.stepUids[i]} className={state.selectedStepIndex === i ? 'selected' : ''}>
             <button type="button" className="step-select" onClick={() => dispatch({ type: 'selectStep', index: i })}>
               <span className="step-select-title">
-                {i + 1}. {step.title || 'Untitled step'}
+                {step.title || 'Untitled step'}
               </span>
               <span className="step-badges">
                 {step.pin && (
